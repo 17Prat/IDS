@@ -1,0 +1,6 @@
+{
+  "name": "Sentinel IDS",
+  "description": "A high-fidelity Intrusion Detection System simulation with real-time traffic monitoring, threat analysis, and network visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
